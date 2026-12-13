@@ -157,7 +157,7 @@ Patched image on `localhost:3207`:
 
 - **Hosted URL:** `https://preview-ryanhenderson.fly.dev/` (Fly.io, region iad)
 - **Date/time PoC verified:** 2026-12-13 (local Docker, original vs. patched)
-- **Commit hash of the patch:** _`<fill in after the patch commit>`_
+- **Commit hash of the patch:** `6b341b9`
   (repo: `https://github.com/ryanhson/preview`)
 
 ### Optional hardening (beyond the required fix)
